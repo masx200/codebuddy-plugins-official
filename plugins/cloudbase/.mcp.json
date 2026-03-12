@@ -1,0 +1,9 @@
+{
+  "cloudbase": {
+    "command": "npx",
+    "args": ["-y", "@cloudbase/cloudbase-mcp@latest"],
+    "env": {
+      "INTEGRATION_IDE": "CodeBuddy"
+    }
+  }
+}
