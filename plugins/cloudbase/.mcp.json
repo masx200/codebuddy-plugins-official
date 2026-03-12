@@ -3,7 +3,7 @@
     "command": "npx",
     "args": ["-y", "@cloudbase/cloudbase-mcp@latest"],
     "env": {
-      "INTEGRATION_IDE": "CodeBuddy"
+      "INTEGRATION_IDE": "CodeBuddyPlugin"
     }
   }
 }
