@@ -1979,6 +1979,15 @@
       },
       "keywords": ["测试用例生成", "自动化测试", "TCase", "TestBuddy", "YottaDB", "ALB", "CloudGame"],
       "category": "测试工具"
+    },
+    {
+      "name": "wedata3",
+      "description": "Wedata3.0 官方插件 —— Data+AI一体化平台，内置Wedata各种能力调用的Skills，通过DataAgents相关Skills可以快速开发调用Wedata引擎、数据、AI资源的数据智能体，并可自动部署到云端直接使用。",
+      "version": "1.0.0",
+      "source": "./plugins/wedata3",
+      "author": {
+        "name": "Wedata"
+      }
     }
   ]
 }
