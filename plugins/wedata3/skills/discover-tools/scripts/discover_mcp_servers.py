@@ -11,9 +11,9 @@ https://cloud.tencent.com/document/product/213/30654
 Credentials and workspace config are read from .env.local via wedata.base.config.
 
 Usage (run from project root):
-    python .codebuddy/skills/discover-tools/scripts/discover_mcp_servers.py
-    python .codebuddy/skills/discover-tools/scripts/discover_mcp_servers.py --format json
-    python .codebuddy/skills/discover-tools/scripts/discover_mcp_servers.py --output tools.md
+    python <skill_dir>/scripts/discover_mcp_servers.py
+    python <skill_dir>/scripts/discover_mcp_servers.py --format json
+    python <skill_dir>/scripts/discover_mcp_servers.py --output tools.md
 """
 
 import argparse
@@ -28,9 +28,9 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 # ── Ensure the project root is on sys.path so we can import wedata.* ──
-# Script lives at .codebuddy/skills/discover-tools/scripts/discover_mcp_servers.py
-# From file → scripts → discover-tools → skills → .codebuddy → project root = 5 levels
-_PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent.parent.parent
+# The script should be executed from the project root (cwd).
+# AI always cd's to the project directory before running this script.
+_PROJECT_ROOT = Path.cwd()
 sys.path.insert(0, str(_PROJECT_ROOT))
 
 from wedata.base.config import AppConfig  # noqa: E402

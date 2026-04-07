@@ -3,6 +3,10 @@ name: wedata-local-mcp-example
 description: "Generate local function_tool wrappers that call the remote WeData MCP Server, and register them into the Agent. Detects user intent automatically and generates only the relevant tool — execute_sql_query for data queries, search_table_by_name only for explicit schema/metadata requests. Most '查表' or '查表详情' mean the user wants actual data, not metadata. Trigger on: '查表', '查表数据', '执行SQL', '跑SQL', 'SELECT', '生成工具', 'run query', 'execute sql', '查表结构', '表Schema', or when called from wedata-quickstart Option 2. If the user mentions tables, SQL, or querying data in the WeData context, this skill is likely what they need."
 ---
 
+## Path Convention
+
+**Note**: `<skill_dir>` is the base directory path prefix of this skill at load time (do not hardcode paths). All references to files inside this skill (templates, resources, etc.) use `<skill_dir>` as the prefix.
+
 ## Goal
 
 Based on user intent, generate **one or both** local `function_tool`s and register them in `agent_server/agent.py`:
@@ -52,7 +56,7 @@ Use `GetTable` only after `ListTables` finds an exact `Name == table_name` match
 ### Source template
 
 ```text
-.codebuddy/skills/wedata-local-mcp-example/resources/local_table_tool.py.template
+<skill_dir>/resources/local_table_tool.py.template
 ```
 
 ### Generated file
@@ -99,7 +103,7 @@ ListComputeResources(WorkspaceId) [always call first]
 ### Source template
 
 ```text
-.codebuddy/skills/wedata-local-mcp-example/resources/local_sql_query_tool.py.template
+<skill_dir>/resources/local_sql_query_tool.py.template
 ```
 
 ### Generated file

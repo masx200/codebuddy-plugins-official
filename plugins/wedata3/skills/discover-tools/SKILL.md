@@ -7,19 +7,23 @@ description: "Discover available MCP servers and tools in the current WeData wor
 
 **Run tool discovery** to understand what MCP servers are available in the current WeData workspace before configuring agent connections.
 
+## Path Convention
+
+**Note**: `<skill_dir>` is the base directory path prefix of this skill at load time (do not hardcode paths). All references to files inside this skill (scripts, etc.) use `<skill_dir>` as the prefix.
+
 ## Run Discovery
 
 ```bash
-python .codebuddy/skills/discover-tools/scripts/discover_mcp_servers.py
+python <skill_dir>/scripts/discover_mcp_servers.py
 ```
 
 **Options:**
 ```bash
 # Output as JSON
-python .codebuddy/skills/discover-tools/scripts/discover_mcp_servers.py --format json
+python <skill_dir>/scripts/discover_mcp_servers.py --format json
 
 # Save results to file
-python .codebuddy/skills/discover-tools/scripts/discover_mcp_servers.py --output tools.md
+python <skill_dir>/scripts/discover_mcp_servers.py --output tools.md
 ```
 
 ## What Gets Discovered
@@ -55,7 +59,7 @@ If `.env.local` does not exist or required fields are missing/placeholder:
 Execute:
 
 ```bash
-python .codebuddy/skills/discover-tools/scripts/discover_mcp_servers.py
+python <skill_dir>/scripts/discover_mcp_servers.py
 ```
 
 The script will:

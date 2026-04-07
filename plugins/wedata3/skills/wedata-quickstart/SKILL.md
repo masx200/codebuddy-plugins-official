@@ -222,7 +222,7 @@ Explain to the user:
 
 After quickstart completes:
 
-1. **Discover available tools** — Run `python .codebuddy/skills/discover-tools/scripts/discover_mcp_servers.py` to find available MCP servers in your workspace (see **discover-tools** skill)
+1. **Discover available tools** — Use the **discover-tools** skill to find available MCP servers in your workspace
 2. **Test locally** — Start the app with `./scripts/start.sh` and try chatting with the agent
 
 ## Example response structure
