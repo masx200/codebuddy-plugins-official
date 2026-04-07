@@ -105,28 +105,28 @@ For each required field, display a status icon:
 
 Present the required fields like this:
 
-> 🔧 **关键配置信息**
+> 🔧 **Key Configuration**
 >
-> 在启动前，您需要手动配置以下信息到 `.env.local` 文件中：
+> Before starting, you need to manually configure the following in your `.env.local` file:
 >
-> **必需配置：**
+> **Required fields:**
 >
-> 1. **腾讯云 AK/SK：**
->    - {❌ or ✅} `LOCAL_SECRET_ID`：腾讯云 SecretId
->    - {❌ or ✅} `LOCAL_SECRET_KEY`：腾讯云 SecretKey
+> 1. **Tencent Cloud AK/SK:**
+>    - {❌ or ✅} `LOCAL_SECRET_ID`: Tencent Cloud SecretId
+>    - {❌ or ✅} `LOCAL_SECRET_KEY`: Tencent Cloud SecretKey
 >
-> 2. **WeData 平台信息：**
->    - {❌ or ✅} `WEDATA_WORKSPACE_ID`：从 WeData 控制台获取工作空间ID
->    - {❌ or ✅} `WEDATA_APP_KEY`：从 WeData 应用管理获取App Key
+> 2. **WeData platform info:**
+>    - {❌ or ✅} `WEDATA_WORKSPACE_ID`: Workspace ID (from the WeData Console)
+>    - {❌ or ✅} `WEDATA_APP_KEY`: App Key (from WeData App Management)
 >
-> 3. **LLM 推理端点：**
->    - {❌ or ✅} `WEDATA_LLM_ENDPOINT`：Agent LLM 推理网关地址
->    - {❌ or ✅} `WEDATA_SDK_ENDPOINT`：WeData SDK API 端点
+> 3. **LLM inference endpoints:**
+>    - {❌ or ✅} `WEDATA_LLM_ENDPOINT`: Agent LLM inference gateway URL
+>    - {❌ or ✅} `WEDATA_SDK_ENDPOINT`: WeData SDK API endpoint
 >
-> ⚠️ **还有 {N} 个必填项未配置！** 请先完成上述 ❌ 标记的配置项再启动。
+> ⚠️ **{N} required field(s) are not yet configured!** Please complete the items marked ❌ above before starting.
 
 If ALL required fields are filled, replace the warning line with:
-> ✅ **所有必填项已配置完成！**
+> ✅ **All required fields are configured!**
 
 The required fields and their sources:
 
@@ -136,9 +136,9 @@ LOCAL_SECRET_ID=<your SecretId>
 LOCAL_SECRET_KEY=<your SecretKey>
 
 # WeData platform
-# 可从 WeData 控制台 URL 中获取，例如：
+# You can find this in the WeData Console URL, e.g.:
 # https://lakehouse-test.cloud.tencent.com/agent/detail/xxx?o=17678671667189298&r=1
-# 其中 o 参数（17678671667189298）即为 workspace ID
+# The 'o' parameter (17678671667189298) is the workspace ID
 WEDATA_WORKSPACE_ID=<your workspace id>
 WEDATA_APP_KEY=<your app key from WeData console>
 
@@ -205,37 +205,7 @@ pip install -r requirements.txt
 
 If any installation errors occur, help the user resolve them before proceeding.
 
-### Step 9: Ask the user to choose a startup mode
-
-Before proceeding, present the user with **two options** and wait for their choice:
-
-> 请选择启动方式：
->
-> **选项 1**：🚀 直接启动 Agent
-> — 跳过工具示例，直接提供启动命令，由你自己在终端执行
->
-> **选项 2**：🛠️ 根据需求生成本地 function_tool 并添加到 Agent 中后提供启动命令
-> — 会根据你的实际需求，按需生成对应的本地 `function_tool`（如查表详情、执行 SQL 查询等），注册到 Agent 后提供启动命令。适合想快速体验工具调用的用户
-
-Wait for the user's choice before continuing — jumping ahead would skip the tool generation flow if they wanted Option 2, and that can't be undone easily.
-
----
-
-**If the user chooses Option 1:**
-
-Continue to Step 10 below — directly provide the startup command.
-
----
-
-**If the user chooses Option 2:**
-
-Ask the user what they want to do (e.g., "查表详情"、"执行 SQL"、"都要"), then read and execute the **wedata-local-mcp-example** skill. That skill will automatically detect the user's intent and generate only the relevant tool(s).
-
-When delegating, make sure the user's answer (their stated intent) is included as context so that `wedata-local-mcp-example` can pick it up for intent detection — otherwise the skill will have no message to detect from and may fall back to generating both tools unnecessarily.
-
-Do NOT continue to Step 10 — the **wedata-local-mcp-example** skill will handle tool generation, agent registration, and providing the startup command.
-
-### Step 10: Provide the startup command to the user
+### Step 9: Provide the startup command and next steps
 
 Tell the user to open a terminal, `cd` to the project root, and run:
 
@@ -248,6 +218,13 @@ Explain to the user:
 - After startup, access the app at `http://localhost:8080` (or the configured `WEDATA_APP_PORT`)
 - Logs are stored at `data/logs/backend.log`
 
+## Next Steps
+
+After quickstart completes:
+
+1. **Discover available tools** — Run `python .codebuddy/skills/discover-tools/scripts/discover_mcp_servers.py` to find available MCP servers in your workspace (see **discover-tools** skill)
+2. **Test locally** — Start the app with `./scripts/start.sh` and try chatting with the agent
+
 ## Example response structure
 
 When helping the user, prefer a concise checklist like this:
@@ -256,15 +233,13 @@ When helping the user, prefer a concise checklist like this:
 2. ✅ Created `.env.local` from `.env.local.example` if missing
 3. ✅ Asked user to get Tencent Cloud `SecretId` and `SecretKey`
 4. 🔧 Checked `.env.local` required fields:
-    - ❌ `LOCAL_SECRET_ID`：未配置
-    - ❌ `LOCAL_SECRET_KEY`：未配置
-    - ❌ `WEDATA_WORKSPACE_ID`：未配置
-    - ❌ `WEDATA_APP_KEY`：未配置
-    - ✅ `WEDATA_LLM_ENDPOINT`：已配置
-    - ✅ `WEDATA_SDK_ENDPOINT`：已配置
-    - ⚠️ **还有 4 个必填项未配置！**
+    - ❌ `LOCAL_SECRET_ID`: not configured
+    - ❌ `LOCAL_SECRET_KEY`: not configured
+    - ❌ `WEDATA_WORKSPACE_ID`: not configured
+    - ❌ `WEDATA_APP_KEY`: not configured
+    - ✅ `WEDATA_LLM_ENDPOINT`: configured
+    - ✅ `WEDATA_SDK_ENDPOINT`: configured
+    - ⚠️ **4 required fields are not yet configured!**
 5. ✅ Optionally enabled MLflow Trace
 6. ✅ Installed dependencies with `pip install -r requirements.txt`
-7. ❓ Asked user to choose startup mode:
-    - Option 1: Provide the startup command → `./scripts/start.sh`
-    - Option 2: Ask user intent, then generate relevant function tool(s) → execute **wedata-local-mcp-example** skill
+7. 🚀 Provided startup command → `./scripts/start.sh`

@@ -67,19 +67,19 @@ If any tool is missing, tell the user how to install it:
 
 Present the user with these options:
 
-> 请选择部署方式：
+> Please choose a deployment mode:
 >
-> **选项 1**：📦 仅上传代码（不触发部署）
-> — 将本地代码打包上传到远程平台，不触发重新部署
+> **Option 1**: 📦 Upload code only (no deployment)
+> — Package and upload local code to the remote platform without triggering a redeployment
 >
-> **选项 2**：🚀 上传代码并部署（推荐）
-> — 打包上传最新代码，然后自动触发远程部署
+> **Option 2**: 🚀 Upload code and deploy (recommended)
+> — Package and upload the latest code, then automatically trigger a remote deployment
 >
-> **选项 3**：⚡ 仅触发部署（使用远程已有代码）
-> — 不上传新代码，直接用远程已有的代码包触发部署
+> **Option 3**: ⚡ Deploy only (using existing remote code)
+> — Skip uploading new code and trigger a deployment using the code package already on the remote platform
 >
-> **选项 4**：🔍 预览模式（dry-run）
-> — 仅预览将要执行的操作和参数，不实际执行
+> **Option 4**: 🔍 Preview mode (dry-run)
+> — Only preview the operations and parameters that would be executed, without actually running anything
 
 **Important:** You MUST wait for the user to respond before proceeding. Do NOT assume a default choice.
 
