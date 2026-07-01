@@ -1979,6 +1979,22 @@
       },
       "keywords": ["测试用例生成", "自动化测试", "TCase", "TestBuddy", "YottaDB", "ALB", "CloudGame"],
       "category": "测试工具"
+    },
+    {
+      "name": "body-state-manager",
+      "description": "从智能手表/AI助手提取健康数据（睡眠、心率、血氧、压力、HRV、运动），解析、保存、分析并生成趋势图与周报。支持华为（小艺）为主，预留跨品牌扩展。",
+      "description_en": "Extract health data (sleep, heart rate, blood oxygen, stress, HRV, exercise) from smartwatches/AI assistants, parse, archive, analyze and generate trend charts and weekly reports. Huawei (Xiaoyi) is supported as v1.0, with cross-brand extension reserved.",
+      "version": "1.0.0",
+      "source": "./plugins/body-state-manager",
+      "author": {
+        "name": "Yang Minghan",
+        "url": "https://github.com/yangminghan"
+      },
+      "homepage": "https://github.com/yangminghan/codebuddy-plugins-official/tree/main/plugins/body-state-manager",
+      "repository": "https://github.com/yangminghan/codebuddy-plugins-official",
+      "license": "MIT",
+      "keywords": ["health", "wearable", "huawei", "hrv", "sleep", "xiaoyi", "workbuddy", "body", "fitness"],
+      "category": "productivity"
     }
   ]
 }
