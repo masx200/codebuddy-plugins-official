@@ -1,0 +1,79 @@
+{
+  "name": "kdniao-search-api",
+  "version": "1.0.0",
+  "description": "KDNiao official express tracking API expert — logistics tracking, waybill recognition, and ETA prediction. Answers integration, billing and usage questions.",
+  "author": {
+    "name": "快递鸟产品部",
+    "email": "service@kdniao.com",
+    "url": "https://www.kdniao.com"
+  },
+  "agents": [
+    "./agents/kdniao-search-api.md"
+  ],
+  "expertType": "agent",
+  "agentName": "kdniao-search-api",
+  "displayName": {
+    "en": "Express Tracking API Expert",
+    "zh": "快递物流API查询"
+  },
+  "profession": {
+    "en": "KDNiao Official API Expert",
+    "zh": "快递鸟官方 API 专家"
+  },
+  "displayDescription": {
+    "en": "Official KDNiao API expert for logistics tracking, waybill recognition and ETA prediction — integration, billing and usage.",
+    "zh": "快递物流API查询专家，解答物流轨迹查询、单号识别、时效预测等产品的对接、计费与使用问题。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "我想了解物流轨迹查询API怎么对接，支持哪些快递公司？",
+    "en": "How do I integrate the logistics tracking API, and which carriers are supported?"
+  },
+  "plugin": "kdniao-search-api",
+  "tags": [
+    {
+      "en": "Logistics Tracking",
+      "zh": "物流轨迹查询"
+    },
+    {
+      "en": "Waybill Recognition",
+      "zh": "单号识别"
+    },
+    {
+      "en": "ETA Prediction",
+      "zh": "时效预测"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "How do I integrate the logistics tracking API, and which carriers are supported?",
+      "zh": "我想了解物流轨迹查询API怎么对接，支持哪些快递公司？"
+    },
+    {
+      "en": "How does the waybill recognition API work? What if one number matches multiple carriers?",
+      "zh": "单号识别API怎么用？一个单号命中多家快递怎么办？"
+    },
+    {
+      "en": "What is the billing rule for the ETA prediction (estimated delivery time) API?",
+      "zh": "时效预测（预计送达时间）API的计费规则是什么？"
+    }
+  ],
+  "repository": "https://github.com/masx200/codebuddy-plugins-official",
+  "homepage": "https://www.kdniao.com",
+  "license": "MIT",
+  "keywords": [
+    "tracking",
+    "waybill",
+    "eta",
+    "query",
+    "Logistics Tracking",
+    "Waybill Recognition",
+    "ETA Prediction",
+    "kdniao",
+    "logistics",
+    "api",
+    "expert",
+    "codebuddy"
+  ]
+}

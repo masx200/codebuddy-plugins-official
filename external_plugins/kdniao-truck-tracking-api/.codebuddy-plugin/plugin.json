@@ -1,0 +1,79 @@
+{
+  "name": "kdniao-truck-tracking-api",
+  "version": "1.0.0",
+  "description": "KDNiao official truck / full-truckload logistics API expert — real-time truck location query, trajectory map and in-transit monitoring. Answers integration, billing and usage questions.",
+  "author": {
+    "name": "快递鸟产品部",
+    "email": "service@kdniao.com",
+    "url": "https://www.kdniao.com"
+  },
+  "agents": [
+    "./agents/kdniao-truck-tracking-api.md"
+  ],
+  "expertType": "agent",
+  "agentName": "kdniao-truck-tracking-api",
+  "displayName": {
+    "en": "Truck Tracking API Expert",
+    "zh": "物流监控轨迹 API 专家"
+  },
+  "profession": {
+    "en": "KDNiao Official API Expert",
+    "zh": "快递鸟官方 API 专家"
+  },
+  "displayDescription": {
+    "en": "KDNiao official API expert for truck location query, trajectory map and in-transit monitoring — integration, billing and usage questions.",
+    "zh": "快递鸟官方 API 专家，为您解答整车位置查询、轨迹地图、在途监控等产品对接、计费、使用问题。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "我想了解整车位置查询API怎么对接，怎么计费？",
+    "en": "How do I integrate the truck location API and how is it billed?"
+  },
+  "plugin": "kdniao-truck-tracking-api",
+  "tags": [
+    {
+      "en": "Truck Location",
+      "zh": "整车位置查询"
+    },
+    {
+      "en": "Trajectory Map",
+      "zh": "整车轨迹地图"
+    },
+    {
+      "en": "In-transit Monitoring",
+      "zh": "车辆在途监控"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "How do I integrate the truck location API and how is it billed?",
+      "zh": "我想了解整车位置查询API怎么对接，怎么计费？"
+    },
+    {
+      "en": "What is the difference between the trajectory map API and the truck location API? Which scenario fits which?",
+      "zh": "整车轨迹地图和整车位置查询有什么区别？分别适合什么场景？"
+    },
+    {
+      "en": "What information can the in-transit monitoring show, and is it for 3PL, shippers or TMS vendors?",
+      "zh": "车辆在途监控能查到哪些信息？适合三方物流、货主还是 TMS 系统商？"
+    }
+  ],
+  "repository": "https://github.com/masx200/codebuddy-plugins-official",
+  "homepage": "https://www.kdniao.com",
+  "license": "MIT",
+  "keywords": [
+    "truck",
+    "full-truckload",
+    "gps",
+    "trajectory",
+    "Truck Location",
+    "Trajectory Map",
+    "In-transit Monitoring",
+    "kdniao",
+    "logistics",
+    "api",
+    "expert",
+    "codebuddy"
+  ]
+}

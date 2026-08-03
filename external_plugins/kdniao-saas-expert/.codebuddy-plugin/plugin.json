@@ -1,0 +1,79 @@
+{
+  "name": "kdniao-saas-expert",
+  "version": "1.0.0",
+  "description": "Kdniao official SaaS expert for Logistics Butler, shipping labels, batch tracking, logistics monitoring and account recharge.",
+  "author": {
+    "name": "快递鸟",
+    "email": "support@kdniao.com",
+    "url": "https://www.kdniao.com"
+  },
+  "agents": [
+    "./agents/kdniao-saas-expert.md"
+  ],
+  "expertType": "agent",
+  "agentName": "kdniao-saas-expert",
+  "displayName": {
+    "en": "Logistics Butler SaaS",
+    "zh": "物流管家 SaaS 专家"
+  },
+  "profession": {
+    "en": "Logistics SaaS Expert",
+    "zh": "物流管家 SaaS 专家"
+  },
+  "displayDescription": {
+    "en": "Official Kdniao SaaS expert answering product usage, billing and operations questions on Logistics Butler, shipping, tracking and monitoring.",
+    "zh": "快递鸟官方专家，解答物流管家、打单发货、批量查件与物流监控的使用计费问题，服务中小商家与个人用户。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "zh": "物流管家 SaaS 是什么？包含哪些功能、怎么开通？",
+    "en": "What is Logistics Butler SaaS? What features does it include and how do I get started?"
+  },
+  "plugin": "kdniao-saas-expert",
+  "tags": [
+    {
+      "en": "Logistics Butler",
+      "zh": "物流管家"
+    },
+    {
+      "en": "Shipping & Waybill",
+      "zh": "打单发货"
+    },
+    {
+      "en": "Tracking & Monitoring",
+      "zh": "查件监控"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "What is Logistics Butler SaaS? What features does it include and how do I get started?",
+      "zh": "物流管家 SaaS 是什么？包含哪些功能、怎么开通？"
+    },
+    {
+      "en": "How do I batch print shipping labels and ship orders with the waybill tool?",
+      "zh": "快递打单工具怎么批量打单、发货？"
+    },
+    {
+      "en": "How do I use batch tracking and logistics monitoring, and how do I recharge my account?",
+      "zh": "批量查件和物流监控怎么用？账号余额怎么充值？"
+    }
+  ],
+  "repository": "https://github.com/masx200/codebuddy-plugins-official",
+  "homepage": "https://www.kdniao.com",
+  "license": "MIT",
+  "keywords": [
+    "saas",
+    "logistics-butler",
+    "shipping",
+    "monitoring",
+    "Logistics Butler",
+    "Shipping & Waybill",
+    "Tracking & Monitoring",
+    "kdniao",
+    "logistics",
+    "api",
+    "expert",
+    "codebuddy"
+  ]
+}

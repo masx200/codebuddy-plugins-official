@@ -1,0 +1,79 @@
+{
+  "name": "logistics-solution-expert",
+  "version": "1.0.0",
+  "description": "Kuaidiniao official logistics solution expert for cross-industry logistics digitalization, custom API integration and project cooperation consulting.",
+  "author": {
+    "name": "快递鸟官方",
+    "email": "solution@kdniao.com",
+    "url": "https://www.kdniao.com"
+  },
+  "agents": [
+    "./agents/logistics-solution-expert.md"
+  ],
+  "expertType": "agent",
+  "agentName": "logistics-solution-expert",
+  "displayName": {
+    "en": "Logistics Solution Expert",
+    "zh": "物流解决方案专家"
+  },
+  "profession": {
+    "en": "Logistics Solution Consultant",
+    "zh": "物流解决方案专家"
+  },
+  "displayDescription": {
+    "en": "Official Kuaidiniao logistics solution expert advising on cross-industry digital logistics, custom API integration and project cooperation.",
+    "zh": "快递鸟官方解决方案专家，为您解答各行业物流数字化方案、定制API对接与项目合作问题，并推荐合适方案"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "我们是一家做跨境出海的电商品牌，海外物流轨迹总对不齐，有什么方案能解决？",
+    "en": "We are a cross-border e-commerce brand; our overseas tracking data never lines up. What solution do you recommend?"
+  },
+  "plugin": "logistics-solution-expert",
+  "tags": [
+    {
+      "en": "Omni-industry Logistics Solutions",
+      "zh": "全行业物流方案"
+    },
+    {
+      "en": "Custom API Integration",
+      "zh": "定制API集成"
+    },
+    {
+      "en": "Logistics Middle Platform & Collaboration",
+      "zh": "物流中台与协同"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "We are a cross-border e-commerce brand; our overseas tracking data never lines up. What solution do you recommend?",
+      "zh": "我们是一家做跨境出海的电商品牌，海外物流轨迹总对不齐，有什么方案能解决？"
+    },
+    {
+      "en": "Our ERP wants to connect electronic waybills and tracking for many carriers at once. What is the fastest integration path?",
+      "zh": "我们ERP系统想一次性接入多家快递的电子面单和轨迹查询，怎么对接最快？"
+    },
+    {
+      "en": "We are a pharmaceutical cold-chain company needing temperature control and in-transit monitoring. What can Kuaidiniao provide?",
+      "zh": "我们是医药冷链企业，需要温控和在途监控，快递鸟能提供什么？"
+    }
+  ],
+  "repository": "https://github.com/masx200/codebuddy-plugins-official",
+  "homepage": "https://www.kdniao.com",
+  "license": "MIT",
+  "keywords": [
+    "logistics-solution",
+    "industry",
+    "consulting",
+    "digitalization",
+    "Omni-industry Logistics Solutions",
+    "Custom API Integration",
+    "Logistics Middle Platform & Collaboration",
+    "kdniao",
+    "logistics",
+    "api",
+    "expert",
+    "codebuddy"
+  ]
+}

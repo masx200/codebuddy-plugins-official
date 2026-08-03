@@ -1,0 +1,79 @@
+{
+  "name": "cross-border-logistics-api-expert",
+  "version": "1.0.0",
+  "description": "Official KDNiao cross-border logistics API expert for international tracking, e-waybill, dedicated line, and customs clearance integration",
+  "author": {
+    "name": "快递鸟",
+    "email": "service@kdniao.com",
+    "url": "https://www.kdniao.com"
+  },
+  "agents": [
+    "./agents/cross-border-logistics-api-expert.md"
+  ],
+  "expertType": "agent",
+  "agentName": "cross-border-logistics-api-expert",
+  "displayName": {
+    "en": "Cross-border Logistics API Expert",
+    "zh": "跨境物流 API 专家"
+  },
+  "profession": {
+    "en": "Cross-border Logistics API Specialist",
+    "zh": "跨境物流 API 专家"
+  },
+  "displayDescription": {
+    "en": "Official KDNiao API expert specializing in international tracking, e-waybill, cross-border lines, customs clearance sync, and multi-language logistics solutions.",
+    "zh": "快递鸟官方API专家，专注国际轨迹查询、电子面单、跨境专线对接、清关节点同步及多语言轨迹展示，为跨境卖家与外贸企业提供专业对接咨询。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "我想了解跨境物流轨迹查询API的接入方式和计费标准",
+    "en": "I want to know about the cross-border logistics tracking API integration and pricing"
+  },
+  "plugin": "cross-border-logistics-api-expert",
+  "tags": [
+    {
+      "en": "International Tracking",
+      "zh": "国际轨迹查询"
+    },
+    {
+      "en": "Cross-border Line",
+      "zh": "跨境专线对接"
+    },
+    {
+      "en": "Customs Clearance Sync",
+      "zh": "清关节点同步"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I want to know about the cross-border logistics tracking API integration and pricing",
+      "zh": "我想了解跨境物流轨迹查询API的接入方式和计费标准"
+    },
+    {
+      "en": "How to integrate international e-waybill API and what countries are supported?",
+      "zh": "国际电子面单API如何对接？支持哪些国家和物流商？"
+    },
+    {
+      "en": "What is the difference between international express, cross-border line, and postal packet?",
+      "zh": "国际快递、跨境专线和邮政小包有什么区别？分别适合什么场景？"
+    }
+  ],
+  "repository": "https://github.com/masx200/codebuddy-plugins-official",
+  "homepage": "https://www.kdniao.com",
+  "license": "MIT",
+  "keywords": [
+    "cross-border",
+    "international-tracking",
+    "e-waybill",
+    "customs",
+    "International Tracking",
+    "Cross-border Line",
+    "Customs Clearance Sync",
+    "kdniao",
+    "logistics",
+    "api",
+    "expert",
+    "codebuddy"
+  ]
+}
