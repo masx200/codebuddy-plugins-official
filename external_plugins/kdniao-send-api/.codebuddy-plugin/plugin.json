@@ -1,0 +1,79 @@
+{
+  "name": "kdniao-send-api",
+  "version": "1.0.0",
+  "description": "KDNiao official shipping & delivery API expert — send order, freight comparison, smart carrier, pickup dispatch, local delivery and instant delivery. Answers integration, billing and usage questions.",
+  "author": {
+    "name": "快递鸟产品部",
+    "email": "service@kdniao.com",
+    "url": "https://www.kdniao.com"
+  },
+  "agents": [
+    "./agents/kdniao-send-api.md"
+  ],
+  "expertType": "agent",
+  "agentName": "kdniao-send-api",
+  "displayName": {
+    "en": "Shipping & Delivery API Expert",
+    "zh": "寄件配送 API 专家"
+  },
+  "profession": {
+    "en": "KDNiao Official API Expert",
+    "zh": "快递鸟官方 API 专家"
+  },
+  "displayDescription": {
+    "en": "Official KDNiao API expert for send order, freight compare, pickup dispatch, local & instant delivery — integration, billing and usage.",
+    "zh": "快递鸟官方 API 专家，为您解答寄件下单、运费比价、上门取件、同城配送等产品对接、计费、使用问题。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "我想了解寄件下单API怎么对接，支持哪些快递公司？",
+    "en": "How do I integrate the send-order API, and which carriers are supported?"
+  },
+  "plugin": "kdniao-send-api",
+  "tags": [
+    {
+      "en": "Send Order",
+      "zh": "寄件下单"
+    },
+    {
+      "en": "Freight Compare",
+      "zh": "运费比价"
+    },
+    {
+      "en": "Local & Instant Delivery",
+      "zh": "同城即时配送"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "How do I integrate the send-order API, and which carriers are supported?",
+      "zh": "我想了解寄件下单API怎么对接，支持哪些快递公司？"
+    },
+    {
+      "en": "How does the freight comparison API work? Which carriers can be compared at once?",
+      "zh": "运费比价API怎么用？能同时对比哪些快递的运费？"
+    },
+    {
+      "en": "How do I call the pickup dispatch API? What is the difference between local delivery and instant delivery?",
+      "zh": "上门取件调度API怎么调用？同城配送和即时物流有什么区别？"
+    }
+  ],
+  "repository": "https://github.com/masx200/codebuddy-plugins-official",
+  "homepage": "https://www.kdniao.com",
+  "license": "MIT",
+  "keywords": [
+    "shipping",
+    "delivery",
+    "pickup",
+    "instant-delivery",
+    "Send Order",
+    "Freight Compare",
+    "Local & Instant Delivery",
+    "kdniao",
+    "logistics",
+    "api",
+    "expert",
+    "codebuddy"
+  ]
+}

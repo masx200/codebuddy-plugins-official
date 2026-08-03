@@ -1,0 +1,79 @@
+{
+  "name": "kdniao-face-api-expert",
+  "version": "1.0.0",
+  "description": "KDNiao official Electronic Waybill API expert for product consultation, integration, billing, and troubleshooting",
+  "author": {
+    "name": "快递鸟",
+    "email": "service@kdniao.com",
+    "url": "https://www.kdniao.com"
+  },
+  "agents": [
+    "./agents/kdniao-face-api-expert.md"
+  ],
+  "expertType": "agent",
+  "agentName": "kdniao-face-api-expert",
+  "displayName": {
+    "en": "Electronic Waybill API Expert",
+    "zh": "电子面单API专家"
+  },
+  "profession": {
+    "en": "Electronic Waybill API Specialist",
+    "zh": "电子面单API专家"
+  },
+  "displayDescription": {
+    "en": "KDNiao official API expert providing professional consultation on electronic waybills, combined labels, privacy waybills, cloud printing, and tracking number resources.",
+    "zh": "快递鸟官方API专家，专业解答电子面单、一联单、隐私面单、云打印、单号资源等产品对接与计费问题。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "电子面单API怎么对接？有哪些快递公司支持？",
+    "en": "How to integrate the electronic waybill API? Which courier companies are supported?"
+  },
+  "plugin": "kdniao-face-api-expert",
+  "tags": [
+    {
+      "en": "Electronic Waybill",
+      "zh": "电子面单对接"
+    },
+    {
+      "en": "Cloud Printing",
+      "zh": "云打印服务"
+    },
+    {
+      "en": "Privacy Protection",
+      "zh": "隐私面单"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "How to integrate the electronic waybill API? Which courier companies are supported?",
+      "zh": "电子面单API怎么对接？有哪些快递公司支持？"
+    },
+    {
+      "en": "What's the difference between standard waybill, combined label, and privacy waybill?",
+      "zh": "标准电子面单、一联单和隐私面单有什么区别？价格怎么算？"
+    },
+    {
+      "en": "How does cloud printing work? How to configure waybill templates?",
+      "zh": "云打印怎么用？面单模板如何配置？"
+    }
+  ],
+  "repository": "https://github.com/masx200/codebuddy-plugins-official",
+  "homepage": "https://www.kdniao.com",
+  "license": "MIT",
+  "keywords": [
+    "electronic-waybill",
+    "waybill",
+    "cloud-printing",
+    "privacy-waybill",
+    "Electronic Waybill",
+    "Cloud Printing",
+    "Privacy Protection",
+    "kdniao",
+    "logistics",
+    "api",
+    "expert",
+    "codebuddy"
+  ]
+}

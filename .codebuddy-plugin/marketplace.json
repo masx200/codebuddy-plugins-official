@@ -358,7 +358,7 @@
       "description": "Real-time statusline HUD for Claude Code - displays context usage, tool activity, agent tracking, and todo progress",
       "license": "MIT"
     },
-     {
+    {
       "name": "cloudbase",
       "source": "./plugins/cloudbase",
       "version": "1.0.0",
@@ -1080,7 +1080,12 @@
       },
       "repository": "https://github.com/CodeBuddy/marketplace",
       "license": "MIT",
-      "keywords": ["skills", "ai", "agent", "productivity"],
+      "keywords": [
+        "skills",
+        "ai",
+        "agent",
+        "productivity"
+      ],
       "category": "productivity"
     },
     {
@@ -1977,8 +1982,58 @@
         "name": "seagullliu",
         "email": "seagullliu@tencent.com"
       },
-      "keywords": ["测试用例生成", "自动化测试", "TCase", "TestBuddy", "YottaDB", "ALB", "CloudGame"],
+      "keywords": [
+        "测试用例生成",
+        "自动化测试",
+        "TCase",
+        "TestBuddy",
+        "YottaDB",
+        "ALB",
+        "CloudGame"
+      ],
       "category": "测试工具"
+    },
+    {
+      "name": "cross-border-logistics-api-expert",
+      "description": "Official KDNiao cross-border logistics API expert for international tracking, e-waybill, dedicated line, and customs clearance integration",
+      "version": "1.0.0",
+      "source": "./external_plugins/cross-border-logistics-api-expert"
+    },
+    {
+      "name": "kdniao-face-api-expert",
+      "description": "KDNiao official Electronic Waybill API expert for product consultation, integration, billing, and troubleshooting",
+      "version": "1.0.0",
+      "source": "./external_plugins/kdniao-face-api-expert"
+    },
+    {
+      "name": "kdniao-saas-expert",
+      "description": "Kdniao official SaaS expert for Logistics Butler, shipping labels, batch tracking, logistics monitoring and account recharge.",
+      "version": "1.0.0",
+      "source": "./external_plugins/kdniao-saas-expert"
+    },
+    {
+      "name": "kdniao-search-api",
+      "description": "KDNiao official express tracking API expert — logistics tracking, waybill recognition, and ETA prediction. Answers integration, billing and usage questions.",
+      "version": "1.0.0",
+      "source": "./external_plugins/kdniao-search-api"
+    },
+    {
+      "name": "kdniao-send-api",
+      "description": "KDNiao official shipping & delivery API expert — send order, freight comparison, smart carrier, pickup dispatch, local delivery and instant delivery. Answers integration, billing and usage questions.",
+      "version": "1.0.0",
+      "source": "./external_plugins/kdniao-send-api"
+    },
+    {
+      "name": "kdniao-truck-tracking-api",
+      "description": "KDNiao official truck / full-truckload logistics API expert — real-time truck location query, trajectory map and in-transit monitoring. Answers integration, billing and usage questions.",
+      "version": "1.0.0",
+      "source": "./external_plugins/kdniao-truck-tracking-api"
+    },
+    {
+      "name": "logistics-solution-expert",
+      "description": "Kuaidiniao official logistics solution expert for cross-industry logistics digitalization, custom API integration and project cooperation consulting.",
+      "version": "1.0.0",
+      "source": "./external_plugins/logistics-solution-expert"
     }
   ]
 }
