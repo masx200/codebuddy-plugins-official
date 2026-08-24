@@ -1,0 +1,37 @@
+{
+  "name": "furniture-product-visual-studio",
+  "version": "1.0.0",
+  "description": "家具产品视觉工作室：覆盖产品白底图、杂志场景图、产品设计渲染、产品印刷线稿四个高频任务。支持「1/2/3/4」快捷口令自动分发，严格遵守产品主体锁定、Master Color Reference 皮色一致性协议与产品结构自检表。",
+  "author": {
+    "name": "YueShangYunJie",
+    "email": "[email protected]",
+    "url": "https://github.com/YueShangYunJie/-Furniture-Product-Visual-Studio-"
+  },
+  "homepage": "https://github.com/YueShangYunJie/-Furniture-Product-Visual-Studio-",
+  "repository": "https://github.com/YueShangYunJie/-Furniture-Product-Visual-Studio-",
+  "license": "MIT",
+  "keywords": [
+    "furniture",
+    "product-photography",
+    "image-generation",
+    "e-commerce",
+    "lineart",
+    "vector",
+    "catalog",
+    "sofa",
+    "interior-design",
+    "render",
+    "white-background",
+    "magazine-scene"
+  ],
+  "category": "design",
+  "features": [
+    "产品白底图（棚拍广告级 8K 纯白底）",
+    "杂志场景图（Vogue/AD 级别室内场景）",
+    "产品设计渲染（换面料 / 换色 / 改结构）",
+    "产品印刷线稿（纸箱唛头 / 说明书级 SVG+PDF+PNG 三件套）",
+    "Master Color Reference 皮色一致性协议",
+    "Pre-Render Checklist 出图前结构自检表",
+    "支持多图角色分配（产品主体 vs 面料/颜色/场景参考）"
+  ]
+}
